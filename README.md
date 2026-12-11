@@ -151,4 +151,4 @@ GROUP BY o.channel;
 Python (pandas, NumPy) · SQL · HTML/JavaScript (dashboard)
 
 ## Contact
-**Your Name** · your.email@example.com · [LinkedIn](https://linkedin.com/in/YOUR-PROFILE)
+**Praveena** ·praveena6141@gmail.com  · [LinkedIn]([https://linkedin.com/in/YOUR-PROFILE](https://www.linkedin.com/in/praveena-m-826261285/))
