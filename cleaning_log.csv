@@ -1,0 +1,14 @@
+step,rows_before,rows_after,rows_changed,note
+1. Rename columns to snake_case,115104,115104,,
+2. Drop duplicate export rows,115104,113425,1679.0,"1,679 duplicate rows removed"
+3. Remove voided orders,113425,112876,549.0,180 voided orders
+4. Remove test orders,112876,112831,45.0,45 test orders
+5. Standardize mixed date formats,112831,112831,,"22,415 US-format and 11,137 text-format rows converted"
+6. Standardize channel names,112831,112831,,15 spellings -> 3 channels
+7. Fix item names against the menu,112831,112831,,"3,104 names corrected"
+8. Parse prices and fix decimal slips,112831,112831,,216 decimal-slip prices fixed; 0 prices still off-menu
+9. Convert numeric columns,112831,112831,,
+10. Flag orders with no customer ID,112831,112831,,"1,170 guest orders kept, flagged"
+11. Null out-of-range ratings,112831,112831,,156 orders had ratings outside 1-5
+12. Flag orders with no time,112831,112831,,390 orders kept; excluded from hourly charts
+13. Check lines sum to order subtotal,112831,112831,,0 mismatched orders
